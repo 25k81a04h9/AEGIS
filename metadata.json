@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AEGIS - Autonomous Emergency Guardian",
+  "description": "The official website and interactive simulation platform of AEGIS: the Autonomous Emergency Guardian Intelligence System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
